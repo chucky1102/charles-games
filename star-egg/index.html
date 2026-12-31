@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>星蛋之家 3D · 星蛋降落</title>
+<link rel="icon" href="./assets/egg.svg">
+
+<link rel="stylesheet" href="./assets/game.css">
+<body>
+<div id="hud"><div class="logo"><svg width="42" height="51" viewBox="0 0 42 51"><path d="M21 3C8 3 -9 47 21 47S34 3 21 3" fill="#fffdf2" stroke="#234369" stroke-width="4"/><path fill="#ffbd33" d="M21 12l4 9 10 2-8 6 2 10-8-5-8 5 2-10-8-6 10-2 4-9"/></svg><div>星蛋之家<small>第一人称 · 3D</small></div></div>
+<div class="stat"><span class="icon">🪙</span><div><b id="money">0</b><small id="income"></small></div></div>
+<div class="stat"><span class="icon" style="background:#7aefd6">💪</span><div><b id="power">0</b><small id="rate"></small></div></div>
+<div class="tools"><button id="account">登录</button><button id="audio" title="设置（O）">⚙ 设置</button><button id="reset">重置</button></div></div>
+<section id="meter"><div><span id="zone"></span><span id="luck"></span></div><div id="slots"><b>低空</b><b>中空</b><b>高空</b></div></section>
+<div id="labels"></div><div id="banner" hidden></div><div id="toast" hidden></div><aside id="look"><small id="guide">WASD 移动　空格跳跃　拖动转向</small><button id="lock">锁定鼠标 M</button> <button id="eggs">星蛋图鉴 E</button> <button id="front">回正 F</button></aside>
+<div id="hint"></div><button id="book">宠物图鉴</button>
+<div id="dock"><button id="train">去训练<small>免费增加力量</small></button><button id="launch">投出星蛋<small>Q 键 · 不消耗力量</small></button><button id="upgrade"><span id="liftTitle">升级哑铃 · U</span><small id="cost"></small></button></div>
+<dialog id="modal"></dialog>
+<span id="fps" hidden>… FPS</span><div id="aim"></div><dialog id="gallery"  aria-labelledby="museumTitle">
+ <header class="gallery-head">
+  <span class="atlas-mark">✦</span>
+  <div><strong id="museumTitle">星蛋收藏馆</strong><small>云上观星屋　·　模型预览</small></div>
+  <button id="leaveGallery">返回 ×</button>
+ </header>
+ <div class="gallery-body">
+  <div id="miniStage">
+   <div class="stage-top"><span id="gCount"></span><button id="gSpin">自动转动</button></div>
+   <div id="gCanvas"></div>
+   <div class="stage-knobs"><button id="gMinus" aria-label="缩小">−</button><button id="gHome">回正</button><button id="gPlus" aria-label="放大">＋</button></div>
+   <span class="stage-tip">拖动旋转　·　滚轮缩放</span>
+  </div>
+  <section class="gallery-menu">
+   <div class="gallery-nav"><button id="gWest" aria-label="上个世界">‹</button><select aria-label="收藏馆世界" id="gWorld"></select><button id="gEast" aria-label="下个世界">›</button></div>
+   <div id="model-title"><span id="modelRank"></span><h2 id="modelName"></h2><div id="modelInfo"></div></div>
+   <div class="model-tabs"><button id="gShowEgg">世界蛋</button><button id="gShowPet">宠物 · 30</button></div>
+   <div id="gPetTools">
+    <label for="gEnchant">附魔预览</label><select id="gEnchant"></select>
+   </div>
+   <div id="gList" aria-label="选择模型"></div>
+   <div class="gallery-nav"><button id="gPrev">‹ 上一个</button><button id="gNext">下一个 ›</button></div>
+  </section>
+ </div>
+</dialog>
+
+
+<dialog id="portal"></dialog>
+<button id="quest"></button>
+<canvas id="fx"></canvas>
+<div id="height"></div>
+<button id="store">商店</button><script type="module" src="./assets/game.js"></script></body></html>
